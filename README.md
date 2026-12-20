@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there, I'm Your Name 👋
 
-<!--
-**NiladriPradhan/NiladriPradhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MERN Stack Developer | Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a passionate developer interested in building modern, scalable, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Working with JavaScript and MERN Stack
+- 🌱 Learning Next.js and Backend Development
+- 🚀 Building real-world full-stack projects
+- 🤖 Exploring AI and Generative AI
+- 🎯 Goal: Become a professional Software Engineer
+
+### 🛠️ Tech Stack
+
+**Frontend**
+- HTML, CSS, JavaScript
+- React.js, Next.js
+- Tailwind CSS
+
+**Backend**
+- Node.js, Express.js
+- MongoDB
+
+**Tools**
+- Git, GitHub
+- VS Code
+
+### 🚀 Featured Projects
+
+- Festivo – Festival Management SaaS
+- Restaurant POS – Point of Sale System
+- Personal Portfolio – Modern Developer Portfolio
+
+### 📫 Connect With Me
+
+- LinkedIn: Your LinkedIn URL
+- Portfolio: Your Portfolio URL
+
+---
+
+⭐ Thanks for visiting my profile!
