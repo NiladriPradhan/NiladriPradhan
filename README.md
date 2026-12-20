@@ -87,56 +87,80 @@ I enjoy working across the frontend and backend, understanding how systems work 
 
 <!-- ======================================================= -->
 <!--                   WHAT I DO                             -->
-<!-- ======================================================= -->
 
 ## 💡 What I Work On
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 Frontend Engineering
+<h3>🌐 Frontend Engineering</h3>
 
-- Responsive interfaces
-- Modern React applications
-- Next.js App Router
-- Component architecture
-- UI interactions and animations
+Building modern, responsive and interactive user interfaces with a focus on usability and performance.
+
+- Responsive web applications
+- Component-based architecture
+- Modern UI/UX implementation
+- Interactive animations
+- Performance optimization
+
+**Technologies**
+
+`React` `Next.js` `JavaScript` `Tailwind CSS`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Backend Engineering
+<h3>⚙️ Backend Engineering</h3>
 
-- REST API development
-- Authentication and authorization
-- Database integration
-- Server-side architecture
-- Error handling and validation
+Designing reliable backend systems, APIs and database-driven applications.
+
+- RESTful API development
+- Authentication & authorization
+- Database design
+- Server-side validation
+- Error handling and security
+
+**Technologies**
+
+`Node.js` `Express.js` `MongoDB` `Redis`
 
 </td>
 </tr>
+
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏢 Full Stack Applications
+<h3>🏗️ Full Stack Development</h3>
 
-- SaaS applications
-- Multi-tenant architecture
+Developing complete applications by connecting frontend interfaces with robust backend services.
+
+- Full stack application development
+- SaaS architecture
+- Multi-tenant systems
 - Role-based access control
-- Business management systems
-- End-to-end application development
+- Business management platforms
+
+**Focus Areas**
+
+`MERN Stack` `Next.js` `System Design`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI Exploration
+<h3>🤖 AI & Emerging Technologies</h3>
 
-- Generative AI concepts
-- AI-assisted development
-- AI-powered application ideas
-- LLM fundamentals
-- AI integration in web applications
+Exploring intelligent technologies and integrating AI capabilities into modern applications.
+
+- Generative AI fundamentals
+- Large Language Models (LLMs)
+- AI-powered application development
+- AI API integration
+- AI-assisted development workflows
+
+**Exploring**
+
+`Generative AI` `LLMs` `AI Engineering`
 
 </td>
 </tr>
@@ -144,6 +168,7 @@ I enjoy working across the frontend and backend, understanding how systems work 
 
 ---
 
+<!-- ================================================ -->
 <!-- ======================================================= -->
 <!--                   FEATURED PROJECTS                     -->
 <!-- ======================================================= -->
