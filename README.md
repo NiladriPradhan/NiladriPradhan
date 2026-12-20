@@ -1,112 +1,293 @@
-# 👋 Hi, I'm Niladri Pradhan
+<!-- ======================================================= -->
+<!--                  HERO SECTION                          -->
+<!-- ======================================================= -->
 
-### 💻 Full Stack Developer | 🤖 AI Enthusiast
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Generative+AI;Always+Learning+Something+New" alt="Typing SVG">
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0891B2&height=220&section=header&text=Niladri%20Pradhan&fontSize=55&fontColor=E2E8F0&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NiladriPradhan&label=Profile%20Views&color=00D9FF&style=flat-square" alt="Profile Views">
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Designing+Scalable+Backend+Systems;Exploring+AI+%26+Generative+AI;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/NiladriPradhan">
+<img src="https://img.shields.io/badge/GitHub-NiladriPradhan-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=NiladriPradhan&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" />
+
+<br/><br/>
+
+**Building. Learning. Experimenting. Improving.**
+
+</div>
 
 ---
 
-## 🚀 About Me
+<!-- ======================================================= -->
+<!--                    ABOUT ME                             -->
+<!-- ======================================================= -->
 
-I'm a passionate **Full Stack Developer and AI Enthusiast** interested in building modern, scalable, and user-friendly applications.
+## 👨‍💻 About Me
 
-- 💻 Interested in full-stack web development.
-- 🚀 Building real-world applications using modern technologies.
-- 🌱 Learning Next.js, backend architecture, and database management.
+Hello! I'm **Niladri Pradhan**, a developer passionate about building modern web applications and exploring Artificial Intelligence.
+
+I enjoy working across the frontend and backend, understanding how systems work internally, and turning ideas into practical software solutions.
+
+- 💻 Interested in Full Stack Development.
+- 🌐 Building applications using the JavaScript ecosystem.
+- ⚙️ Interested in backend architecture and API development.
+- 🗄️ Working with databases and data management.
 - 🤖 Exploring Artificial Intelligence and Generative AI.
-- 🎯 Working towards becoming a skilled Software Engineer.
-- ⚡ I enjoy learning new technologies and solving problems.
+- 🚀 Interested in building AI-powered applications.
+- 📚 Continuously improving my programming and problem-solving skills.
+
+**My goal:** Become a skilled software engineer capable of designing, developing, and deploying production-ready applications.
 
 ---
 
-## 🛠️ Tech Stack
+<!-- ======================================================= -->
+<!--                    TECH STACK                           -->
+<!-- ======================================================= -->
 
-### Frontend
+## 🧰 Technology Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### 🎨 Frontend Development
 
-### Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-### 🎉 Festivo — Festival Management SaaS
-
-A multi-tenant festival management platform for managing festivals, donations, expenses, members, receipts, and financial reports.
-
-**Tech Stack:** Next.js, TypeScript, MongoDB, Tailwind CSS.
-
-### 🍽️ Restaurant POS System
-
-A restaurant Point of Sale application with role-based access for Admin, Manager, Cashier, and Waiter.
-
-**Tech Stack:** React, Node.js, Express.js, MongoDB.
-
-### 🌐 Personal Developer Portfolio
-
-A modern portfolio website focused on clean design, smooth scrolling, and interactive user experiences.
-
-**Tech Stack:** Next.js, JavaScript, Tailwind CSS, Lenis.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NiladriPradhan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NiladriPradhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" />
 </p>
 
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=NiladriPradhan&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+</p>
+
+### 🗄️ Database & Storage
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" />
+</p>
+
+### 🔧 Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark" />
+</p>
+
+### 🤖 AI & Emerging Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20Engineering-Learning-0891B2?style=for-the-badge" />
 </p>
 
 ---
+
+<!-- ======================================================= -->
+<!--                   WHAT I DO                             -->
+<!-- ======================================================= -->
+
+## 💡 What I Work On
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Frontend Engineering
+
+- Responsive interfaces
+- Modern React applications
+- Next.js App Router
+- Component architecture
+- UI interactions and animations
+
+</td>
+<td width="50%">
+
+### ⚙️ Backend Engineering
+
+- REST API development
+- Authentication and authorization
+- Database integration
+- Server-side architecture
+- Error handling and validation
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏢 Full Stack Applications
+
+- SaaS applications
+- Multi-tenant architecture
+- Role-based access control
+- Business management systems
+- End-to-end application development
+
+</td>
+<td width="50%">
+
+### 🤖 AI Exploration
+
+- Generative AI concepts
+- AI-assisted development
+- AI-powered application ideas
+- LLM fundamentals
+- AI integration in web applications
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ======================================================= -->
+<!--                   FEATURED PROJECTS                     -->
+<!-- ======================================================= -->
+
+## 🚀 Featured Projects
+
+### 01. 🎉 Festivo — Festival Management SaaS
+
+A multi-tenant festival management platform designed to help organizations manage festivals and their financial activities.
+
+**Key Features**
+
+- Multiple organizations and festivals
+- Donation and collection management
+- Expense tracking
+- Member management
+- Receipt generation
+- Financial reporting
+
+**Technology Stack**
+
+`Next.js` `TypeScript` `MongoDB` `Tailwind CSS`
+
+---
+
+### 02. 🍽️ Restaurant POS System
+
+A full-stack Point of Sale system designed to manage restaurant operations with role-based access.
+
+**Key Features**
+
+- Admin, Manager, Cashier and Waiter roles
+- Restaurant order management
+- Payment management
+- Cash, UPI, Card and Split payments
+- Role-based permissions
+
+**Technology Stack**
+
+`React` `Node.js` `Express.js` `MongoDB`
+
+---
+
+### 03. 🌐 Personal Developer Portfolio
+
+A modern portfolio website focused on showcasing development skills, projects, and professional work.
+
+**Key Features**
+
+- Modern responsive design
+- Smooth scrolling with Lenis
+- Interactive sections
+- Modern animations
+- Project showcase
+
+**Technology Stack**
+
+`Next.js` `JavaScript` `Tailwind CSS` `Lenis`
+
+---
+
+<!-- ======================================================= -->
+<!--                   GITHUB ANALYTICS                      -->
+<!-- ======================================================= -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NiladriPradhan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NiladriPradhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most Used Languages" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=NiladriPradhan&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" />
+
+</div>
+
+---
+
+<!-- ======================================================= -->
+<!--                CONTRIBUTION ACTIVITY                    -->
+<!-- ======================================================= -->
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NiladriPradhan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph">
-</p>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NiladriPradhan&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph" />
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+<!-- ======================================================= -->
+<!--                     CURRENT FOCUS                       -->
+<!-- ======================================================= -->
 
-<p align="center">
-  <a href="https://github.com/NiladriPradhan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+## 🎯 Current Learning Focus
+
+- Advanced Next.js and application architecture.
+- Backend development with Node.js and Express.
+- Redis and database optimization.
+- Authentication, authorization and security.
+- System design fundamentals.
+- Generative AI and LLM integration.
+- AI-assisted software engineering workflows.
 
 ---
 
-<p align="center">
-  <b>💡 Code. Learn. Build. Repeat.</b>
-  <br>
-  ⭐ Thanks for visiting my profile!
-</p>
+<!-- ======================================================= -->
+<!--                    CONNECT WITH ME                      -->
+<!-- ======================================================= -->
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/NiladriPradhan">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Replace with your actual LinkedIn profile URL -->
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ======================================================= -->
+<!--                       FOOTER                            -->
+<!-- ======================================================= -->
+
+<div align="center">
+
+### 💭 Developer Mindset
+
+**"Great software is built through curiosity, consistency, and continuous learning."**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0F172A,100:020617&height=120&section=footer" />
+
+</div>
