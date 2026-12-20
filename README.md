@@ -172,57 +172,103 @@ Exploring intelligent technologies and integrating AI capabilities into modern a
 <!-- ======================================================= -->
 <!--                   FEATURED PROJECTS                     -->
 <!-- ======================================================= -->
-
 ## 🚀 Featured Projects
 
-### 01. 🎉 Festivo — Festival Management SaaS
+A selection of applications focused on solving real-world problems through modern web technologies.
 
-A multi-tenant festival management platform designed to help organizations manage festivals and their financial activities.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Key Features**
+### 🎉 Festivo
+**Festival Management SaaS**
 
-- Multiple organizations and festivals
-- Donation and collection management
-- Expense tracking
-- Member management
-- Receipt generation
-- Financial reporting
+A multi-tenant platform for managing festivals, donations, expenses, members, receipts, and financial reports.
 
-**Technology Stack**
+**Tech Stack**
 
 `Next.js` `TypeScript` `MongoDB` `Tailwind CSS`
 
----
+**Focus:** SaaS Architecture · Multi-tenancy · Financial Management
 
-### 02. 🍽️ Restaurant POS System
+</td>
+<td width="50%" valign="top">
 
-A full-stack Point of Sale system designed to manage restaurant operations with role-based access.
+### 🍽️ Restaurant POS System
+**Restaurant Management Platform**
 
-**Key Features**
+A point-of-sale application with role-based access for administrators, managers, cashiers, and waiters.
 
-- Admin, Manager, Cashier and Waiter roles
-- Restaurant order management
-- Payment management
-- Cash, UPI, Card and Split payments
-- Role-based permissions
-
-**Technology Stack**
+**Tech Stack**
 
 `React` `Node.js` `Express.js` `MongoDB`
 
+**Focus:** Role-Based Access · Order Management · Payments
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👨‍💼 Employee Management System
+**Workforce Management Platform**
+
+A system designed to manage employee information, departments, attendance, and employee records.
+
+**Tech Stack**
+
+`React` `Node.js` `Express.js` `MongoDB`
+
+**Focus:** Employee Records · Attendance · Administration
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Student Management System
+**Academic Management Platform**
+
+An application for managing student profiles, courses, attendance, academic records, and related information.
+
+**Tech Stack**
+
+`React` `Node.js` `Express.js` `MongoDB`
+
+**Focus:** Student Records · Course Management · Attendance
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Personal Developer Portfolio
+**Personal Portfolio Website**
+
+A modern portfolio showcasing development skills, projects, and professional experience with smooth scrolling interactions.
+
+**Tech Stack**
+
+`Next.js` `JavaScript` `Tailwind CSS` `Lenis`
+
+**Focus:** UI/UX · Responsive Design · Smooth Animations
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ More Projects Coming Soon
+
+Continuously building and exploring new ideas to improve my full-stack development and problem-solving skills.
+
+**Currently Exploring**
+
+`Generative AI` `Redis` `System Design`
+
+</td>
+</tr>
+</table>
+
 ---
 
-### 03. 🌐 Personal Developer Portfolio
 
-A modern portfolio website focused on showcasing development skills, projects, and professional work.
-
-**Key Features**
-
-- Modern responsive design
-- Smooth scrolling with Lenis
-- Interactive sections
-- Modern animations
-- Project showcase
 
 **Technology Stack**
 
