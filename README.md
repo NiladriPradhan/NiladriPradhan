@@ -203,6 +203,11 @@ A point-of-sale application with role-based access for administrators, managers,
 
 `React` `Node.js` `Express.js` `MongoDB`
 
+
+<a href="https://restaurant-pos-system-client.vercel.app/login">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-0891B2?style=for-the-badge&logoColor=white" alt="Restaurant POS Live Demo">
+</a>
+
 **Focus:** Role-Based Access · Order Management · Payments
 
 </td>
@@ -218,6 +223,10 @@ A system designed to manage employee information, departments, attendance, and e
 **Tech Stack**
 
 `React` `Node.js` `Express.js` `MongoDB`
+<a href="https://ems-frontend-ochre-one.vercel.app/login">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-0891B2?style=for-the-badge&logoColor=white" alt="Employee Management Live Demo">
+</a>
+
 
 **Focus:** Employee Records · Attendance · Administration
 
@@ -232,6 +241,8 @@ An application for managing student profiles, courses, attendance, academic reco
 **Tech Stack**
 
 `React` `Node.js` `Express.js` `MongoDB`
+
+<a href="https://student-management-system-frontend-pi.vercel.app/">   <img src="https://img.shields.io/badge/🚀_Live_Demo-0891B2?style=for-the-badge&logoColor=white" alt="Student Management Live Demo"> </a>
 
 **Focus:** Student Records · Course Management · Attendance
 
@@ -248,6 +259,14 @@ A modern portfolio showcasing development skills, projects, and professional exp
 **Tech Stack**
 
 `Next.js` `JavaScript` `Tailwind CSS` `Lenis`
+
+<div align="center">
+
+<a href="https://github.com/NiladriPradhan"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
+
+<a href="https://niladri-dev.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" /> </a>
+
+</div>
 
 **Focus:** UI/UX · Responsive Design · Smooth Animations
 
